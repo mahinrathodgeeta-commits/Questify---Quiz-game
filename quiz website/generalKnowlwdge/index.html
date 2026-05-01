@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="website icon" type="image/png" href="../lo.png">
+    <title>Questify - General Knowledge Quiz</title>
+</head>
+
+<body>
+    <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>General Knowledge Quiz</h1>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="quiz-info">
+                <span id="questionCounter">Question 1 of 20</span>
+                <span id="scoreDisplay">Score: 0</span>
+            </div>
+            <div class="timer-container">
+                <span class="timer-label">Time Left:</span>
+                <span class="timer-value" id="timerValue">30</span>
+                <div class="timer-bar">
+                    <div class="timer-fill" id="timerFill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="quizBox">
+            <div class="question" id="questionText">
+                Loading question...
+            </div>
+
+            <div class="options" id="optionsContainer">
+            </div>
+        </div>
+
+        <div class="quiz-footer">
+            <button id="prevBtn" class="nav-btn" disabled>Previous</button>
+            <button id="nextBtn" class="nav-btn" disabled>Next</button>
+        </div>
+    </div>
+
+    <div id="resultBox" class="result-container hidden">
+        <div class="result-content">
+            <h2>Quiz Completed!</h2>
+            <div class="result-score">
+                <span id="finalScore">0</span> / <span id="totalQuestions">0</span>
+            </div>
+            <p id="resultMessage"></p>
+            <div class="result-buttons">
+                <button id="restartBtn" class="primary-btn">Restart Quiz</button>
+                <button id="homeBtn" class="secondary-btn">Back to Home</button>
+                <button id="leaderboardBtn" class="secondary-btn">View Leaderboard</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="leaderboardModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2>Leaderboard</h2>
+            <div id="leaderboardList" class="leaderboard-list"></div>
+            <div class="name-input-container" id="nameInputContainer">
+                <input type="text" id="playerName" placeholder="Enter your name" maxlength="20">
+                <button id="saveScoreBtn" class="primary-btn">Save Score</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+
